@@ -1,0 +1,9 @@
+{
+  "sharpe": 1.24,
+  "hit_rate": 0.5966,
+  "ann_return": 0.0249,
+  "ann_vol": 0.02,
+  "max_drawdown": -0.0206,
+  "active_weeks": 238,
+  "avg_position": 0.778
+}
